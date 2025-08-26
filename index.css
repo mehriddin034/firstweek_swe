@@ -1,0 +1,14 @@
+button {
+    color: white;
+    background-color: blue;
+    border-radius: 20%;
+    cursor: pointer;
+}
+#container{
+    gap: 100px;
+    display: flex;
+
+}
+button:hover{
+    background-color: black;
+}
